@@ -1,0 +1,23 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/bookmarks
+
+- TO DO NOTES:
+    - Traggo:
+        - abbr: GH
+          href: http://192.168.16.169:3030/
+
+- Trilium:
+    - Trilium Notes:
+        - abbr: GH
+          href: http://192.168.16.169:8080/
+
+- Social:
+    - Reddit:
+        - abbr: RE
+          href: https://reddit.com/
+
+- Entertainment:
+    - YouTube:
+        - abbr: YT
+          href: https://youtube.com/

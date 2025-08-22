@@ -1,0 +1,214 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/services/
+
+- Networking:
+    - Portainer.oi:
+        href: http://192.168.16.169:9000/
+        description: Homepage is awesome
+        icon: portainer.png
+
+    - OPNsense Firewall :
+        href: http://192.168.16.1/
+        description: Firewall
+        icon: opnsense.png
+
+    - Nginx Proxy Manager :
+        href: http://192.168.16.169:81/
+        description: Firewall
+        icon: si-nginxproxymanager-#F15833
+    
+    - Cloud Flare :
+        href: https://dash.cloudflare.com/login
+        description: Domain Management
+        icon: cloudflare.png
+
+    - AWS Cloud :
+        href: https://signin.aws.amazon.com/
+        description: Cloud Server
+        icon: aws.png
+   
+    - AWS EC2 Console :
+        href: https://ap-southeast-2.console.aws.amazon.com/
+        description: Ec2 Instance
+        icon: nextcloud.png
+     
+    - MiKROTiK :
+        href: http://10.147.20.216/
+        description: Mang Roger Farm 
+        icon: mikrotik.png
+
+- Wifi Vendo Machine:
+    - JANING:
+        href: http://10.147.20.66/admin
+        description: Janing Pisowifi Machine
+        icon: zerotier.png
+
+    - OYAN:
+        href: http://10.147.20.25/admin
+        description: Oyan Pisowifi Machine
+        icon: zerotier.png
+
+    - BBJAMES:
+        href: http://10.147.20.51/admin
+        description: Bbjames Pisowifi Machine
+        icon: zerotier.png
+
+    - DURIAS:
+        href: http://10.147.20.51/admin
+        description: Bacagay Pisowifi Machine
+        icon: zerotier.png
+  
+    - FEROLINO:
+        href: http://10.147.20.125/admin
+        description: Bagacay Pisowifi Machine
+        icon: zerotier.png
+
+    - MANG-ROGER:
+        href: http://10.147.20.249/admin
+        description: Mang-Roger Pisowifi Machine
+        icon: zerotier.png
+
+    - TATA COUNSELOR:
+        href: http://10.147.20.241/admin
+        description: Marapong Pisowifi Machine
+        icon: si-proxmox-#E57000
+
+
+- Area 2 Vendo Machine:
+    - BULICON:
+        href: http://10.147.20.176/admin
+        description: Bulicon Pisowifi Machine       
+        icon: zerotier.png
+
+    - ELUMBARING:
+        href: http://10.147.17.10/admin
+        description: Bagacay Pisowifi Machine       
+        icon: zerotier.png
+
+    - MASHANG:
+        href: http://10.147.20.93/admin
+        description: Mulatuhan Pisowifi Machine       
+        icon: zerotier.png
+
+    - TRUMATA:
+        href: http://10.147.20.40/admin
+        description: Sipaloc Pisowifi Machine       
+        icon: zerotier.png
+  
+    - FERNAND:
+        href: http://10.147.20.104/admin
+        description: Mulatuhan Pisowifi Machine       
+        icon: zerotier.png
+
+    - JALOOT:
+        href: http://10.147.20.184/admin
+        description: Jaloot Pisowifi Machine       
+        icon: zerotier.png
+
+    - GING & DODO:
+        href: http://10.147.20.124/admin        
+        description: Mulatuhan pisowifi Machine
+        icon: si-proxmox-#E57000
+
+
+- Vendo Area 2:
+    - GOMER:
+        href: http://10.147.20.163/admin
+        description: Sibutad Pisowifi Machine
+        icon: zerotier.png
+
+    - MAPANG:
+        href: http://10.147.20.230/admin
+        description: Mapang Pisowifi machine
+        icon: code.png
+
+    - SK-DILAPA:
+        href: http://10.147.17.37/admin
+        description: Dilapa Pisowifi machine
+        icon: coder.png
+
+    - ELUMBARING:
+        href: http://10.147.17.10/admin
+        description: Bagacay pisowifi machine
+        icon: cloud66.png
+  
+    - Mapang Vendo Machine:
+        href: http://localhost/
+        description: Mapang pisowifi machine
+        icon: cloudpanel.png
+
+    - Sibutad Vendo Machine:
+        href: http://10.147.20.163/admin
+        description: Gomer pisowifi machine
+        icon: codex.png
+
+    - Mashang Vendo Machine:
+        href: http://10.147.20.93/admin
+        description: Mashang pisowifi machine
+        icon: si-proxmox-#E57000
+
+
+- OTHER'S REMOTE SYSTEM:
+    
+    - MiKROTiK :
+        href: http://10.147.20.216/
+        description: Mang Roger Farm 
+        icon: mikrotik.png
+
+    - Mulatuhan Vendo Machine:
+        href: http://10.147.20.104/admin
+        description: Fernand pisowifi machine
+        icon: coder.png
+
+    - Bacagay Vendo Machine:
+        href: http://10.147.20.125/admin
+        description: Ferolino pisowifi machine
+        icon: cloud66.png
+  
+    - Calilic Vendo Machine:
+        href: http://10.147.20.85/admin
+        description: Ongkoy pisowifi machine
+        icon: cloudpanel.png
+
+    - DilapaSK Vendo Machine:
+        href: http://10.147.17.37/admin
+        description: Dilapa SK pisowifi machine
+        icon: codex.png
+
+    - Marapong Vendo Machine:
+        href: http://10.147.17.42/admin
+        description: Konsehal Elumbaring pisowifi machine
+        icon: si-proxmox-#E57000
+
+
+- Monitoring:
+    - Uptime Kuma:
+        href: http://192.168.16.169:3001/
+        description: Uptime Monitoring tools
+        icon: sonarr.png
+
+    - Hover:
+        href: https://www.hover.com/signin
+        description: Domain Registrar
+        icon: si-hive_blockchain-#E31337
+
+    - Vendo Machine OYAN:
+        href: http://localhost/
+        description: Oyan pisowifi machine
+        icon: glances.png
+
+    - Vendo Machine OYAN:
+        href: http://localhost/
+        description: Oyan pisowifi machine
+        icon: apple.png
+
+    - Vendo Machine OYAN:
+        href: http://localhost/
+        description: Oyan pisowifi machine
+        icon: gollum.png
+
+    - Starlink Account:
+        href: http://localhost/
+        description: Starlink dashboard
+        icon: gogs.png
